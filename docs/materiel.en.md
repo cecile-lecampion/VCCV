@@ -16,7 +16,7 @@ whole plant down to the photosynthetic chain.
 
     ---
 
-    ![The leaf box](images/materiel/boite-feuille.png){ .illustration }
+    ![The leaf box](images/materiel/boite_feuille.png){ .illustration }
 
     An *Arabidopsis thaliana* rosette in its pot, which opens like a box
     onto panels describing the structure of the leaf. The panel visuals are
