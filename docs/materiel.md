@@ -16,7 +16,7 @@ de la plante entière jusqu'à la chaîne photosynthétique.
 
     ---
 
-    ![La boîte-feuille](images/materiel/boite-feuille.png){ .illustration }
+    ![La boîte-feuille](images/materiel/boite_feuille.png){ .illustration }
 
     Une rosette d'*Arabidopsis thaliana* dans son pot, qui s'ouvre comme une
     boîte sur des plaques décrivant la structure de la feuille. Les visuels
