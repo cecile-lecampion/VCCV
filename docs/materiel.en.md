@@ -86,7 +86,7 @@ A few accessories complete the kit:
 
 ## What you need besides the printed pieces
 
-- **marbles**, which represent the electrons;
+- **Glass marbles**, which represent the electrons, and **metal** ones (15 mm diameter), which represent the H+ protons.;
 - **sweets**, which represent the sugar produced (no electrons… no sweets!);
 - if possible, a school **microscope** to look at a leaf;
 - the [cards](cartes.md), printed on thick paper.
@@ -114,9 +114,3 @@ photos):
 *Printing tips and detailed assembly instructions will be added once the
 models are finalised.*
 
-??? question "There is no hook for the water and oxygen labels on photosystem II. What should I do?"
-    Small hooks printed in PLA are too fragile to bear the weight and
-    handling of the labels. Instead, we made a hole in which we glue a small
-    nail or, even better, a shelf support peg like those used in flat-pack
-    furniture (there are often spare ones). We will update the models as
-    soon as we find a better solution!

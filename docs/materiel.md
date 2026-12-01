@@ -86,7 +86,7 @@ Quelques accessoires complètent le set :
 
 ## À prévoir en plus des impressions
 
-- des **billes**, qui représentent les électrons ;
+- des **billes en verre** , qui représentent les électrons et d'autres en **métal** (diamètre 15 mm) pour les protons H+ ;
 - des **bonbons**, qui représentent le sucre produit (pas d'électron… pas de bonbon !) ;
 - si possible, un **microscope** pédagogique pour observer une feuille ;
 - les [cartes](cartes.md), imprimées sur papier épais.
@@ -115,10 +115,3 @@ guide, photos) :
 *Les conseils d'impression et les instructions de montage détaillées seront
 ajoutés quand les modèles seront finalisés.*
 
-??? question "Il n'y a pas d'accroche pour les étiquettes de l'eau et de l'oxygène sur le photosystème II. Comment faire ?"
-    Les petites accroches imprimées en PLA sont trop fragiles pour supporter
-    le poids et la manipulation des étiquettes. Nous leur avons préféré un
-    trou dans lequel nous collons un petit clou ou, encore mieux, un
-    taquet d'étagère comme ceux des meubles en kit (on en a souvent en
-    surplus). Nous mettrons les modèles à jour dès que nous aurons trouvé
-    une meilleure solution !
