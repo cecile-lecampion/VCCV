@@ -8,6 +8,8 @@ hide:
 Quelques images de l'atelier en action. Vous utilisez le modèle ?
 [Envoyez-nous vos photos](credits.md#nous-contacter) !
 
+
+
 ## École des Tilleuls – Treignat (Allier)
 
 <div class="galerie" markdown>
