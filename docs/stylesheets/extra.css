@@ -148,3 +148,33 @@
   object-fit: contain;
   vertical-align: bottom;
 }
+
+/* Galerie : photo de couverture des événements repliés */
+.md-typeset .galerie-couverture {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+
+/* Galerie : encadré repliable « Voir les autres photos » (??? photos) */
+:root {
+  --md-admonition-icon--photos: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 16V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2m-11-4 2.03 2.71L16 11l4 5H8M2 6v14a2 2 0 0 0 2 2h14v-2H4V6"/></svg>');
+}
+.md-typeset .admonition.photos,
+.md-typeset details.photos {
+  border-color: var(--md-primary-fg-color);
+  max-width: 100%;
+}
+.md-typeset .photos > .admonition-title,
+.md-typeset .photos > summary {
+  background-color: rgba(76, 175, 80, 0.1);
+}
+.md-typeset .photos > .admonition-title::before,
+.md-typeset .photos > summary::before {
+  background-color: var(--md-primary-fg-color);
+  -webkit-mask-image: var(--md-admonition-icon--photos);
+          mask-image: var(--md-admonition-icon--photos);
+}
