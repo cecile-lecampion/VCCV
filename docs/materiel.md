@@ -17,7 +17,7 @@ de la plante entière jusqu'à la chaîne photosynthétique.
 
     ---
 
-    Une rosette d'*Arabidopsis thaliana* dans son pot, qui s'ouvre comme une
+    ![boite_feuille](/Users/cecile/Library/CloudStorage/OneDrive-Aix-MarseilleUniversité/Voyage_au_coeur_de_la_cellule_végétale/boite_feuille.png)Une rosette d'*Arabidopsis thaliana* dans son pot, qui s'ouvre comme une
     boîte sur des plaques décrivant la structure de la feuille. Les visuels
     des plaques sont à imprimer sur papier cartonné et à coller.
 

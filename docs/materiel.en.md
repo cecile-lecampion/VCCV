@@ -17,7 +17,7 @@ whole plant down to the photosynthetic chain.
 
     ---
 
-    An *Arabidopsis thaliana* rosette in its pot, which opens like a box
+    ![boite_feuille](/Users/cecile/Library/CloudStorage/OneDrive-Aix-MarseilleUniversité/Voyage_au_coeur_de_la_cellule_végétale/boite_feuille.png)An *Arabidopsis thaliana* rosette in its pot, which opens like a box
     onto panels describing the structure of the leaf. The panel visuals are
     printed on card and glued on.
 
