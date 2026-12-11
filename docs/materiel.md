@@ -154,12 +154,12 @@ Un clic sur :material-download: télécharge directement le fichier.
 
     | Pièce | Fichier | Nb | Couleur | Supports | Remarques |
     |---|---|:-:|---|:-:|---|
-    | **Détaillée** – fond de la cellule | [:material-download: cell_fond.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Plant_cell/ceel_detailled/cell_fond.stl) | 1| Vert foncé| Non|  |
+    | Détaillée – fond de la cellule | [:material-download: cell_fond.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Plant_cell/ceel_detailled/cell_fond.stl) | 1| Vert foncé| Non|  |
     | Noyau | [:material-download: noyau.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Plant_cell/ceel_detailled/noyau.stl) | 1| Noir| Oui + brim 8%|  |
     | Vacuole | [:material-download: vacuole.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Plant_cell/ceel_detailled/vacuole.stl) |1 |Translucide |Non |  |
     | Mitochondries | [:material-download: mitochondries.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Plant_cell/ceel_detailled/mitochondries.stl) |3 |Blanc |Oui + brim 8% |  |
     | Chloroplaste | [:material-download: chloroplaste.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Plant_cell/ceel_detailled/chloroplaste.stl) | 10|Vert clair | Oui + brim 8% |  |
-    | **Microscope** – membrane | [membrane_micro.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Plant_cell/Cell_micro/membrane_micro.obj) |1|Vert foncé | Non| |
+    | Microscope – membrane | [membrane_micro.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Plant_cell/Cell_micro/membrane_micro.obj) |1|Vert foncé | Non| |
     | Cytoplasme | [cyto_micro.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Plant_cell/Cell_micro/cyto_micro.obj) | 1| Beige rosé| Non|  |
     | Vacuole | [vacuole_micro.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Plant_cell/Cell_micro/vacuole_micro.obj) | 1| Translucide| Non|  |
     | Chloroplastes | [chloroplaste_micro.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Plant_cell/Cell_micro/chloroplaste_micro.obj) | 12| Vert clair | Oui + brim 8% |  |
@@ -168,21 +168,21 @@ Un clic sur :material-download: télécharge directement le fichier.
 
     | Pièce | Fichier | Nb | Couleur | Supports | Remarques |
     |---|---|:-:|---|:-:|---|
-    | **Feuille** | [:material-download: leaf.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/leaf_with_colored_vein/obj/leaf.zip) | 1|Vert clair et vert foncé| Oui | Impression très longue : envisager de peindre les nervures plutôt qu'une impression en deux couleurs|
+    | Feuille | [:material-download: leaf.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/leaf_with_colored_vein/obj/leaf.zip) | 1|Vert clair et vert foncé| Oui | Impression très longue : envisager de peindre les nervures plutôt qu'une impression en deux couleurs|
     | Tiroir 1 | [:material-download: drawer1.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/leaf_with_colored_vein/obj/drawer1.zip) | 1| Vert clair| Oui |  |
     | Tiroir 2 | [:material-download: drawer2.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/leaf_with_colored_vein/obj/drawer2.zip) | 1| Vert clair| Oui | |
     | Attaches | [:material-download: fasteners.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/leaf_with_colored_vein/obj/fasteners.zip) | 2| Vert clair| Non |  |
-    | **Soleil** (soleil, bras, socle) | [:material-download: soleil complet final.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/soleil/obj/soleil%20complet%20final.zip) | 1| Jaune | Oui|  |
-    | **Goutte d'eau** grande | [:material-download: goutte_grande.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/goutte/obj/goutte_grande.zip) | 1| Bleu| Oui |  |
+    | Soleil (soleil, bras, socle) | [:material-download: soleil complet final.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/soleil/obj/soleil%20complet%20final.zip) | 1| Jaune | Oui|  |
+    | Goutte d'eau grande | [:material-download: goutte_grande.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/goutte/obj/goutte_grande.zip) | 1| Bleu| Oui |  |
     | Tiroir de la goutte | [:material-download: tiroir.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/goutte/obj/tiroir.zip) | 1| Bleu| Oui|  |
     | Goutte d'eau petite | [goutte_petite.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Photosynth%C3%A8se_petits/goutte/obj/goutte_petite.obj) | 4 ou 5| Bleu| brim 8%|  |
-    | **CO~2~** – carbone (grand) | [:material-download: C_grand.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/CO2/obj/C_grand.zip) | 1| Noir| Oui|  À assembler avec les oxygènes|
+    | CO~2~ – carbone (grand) | [:material-download: C_grand.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/CO2/obj/C_grand.zip) | 1| Noir| Oui|  À assembler avec les oxygènes|
     | Oxygène (grand) | [:material-download: O_grand.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/CO2/obj/O_grand.zip) | 2| Rouge| Oui | À assembler avec le carbone|
     | Tiroir du CO~2~ | [:material-download: tiroir.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/CO2/obj/tiroir.zip) | 1| Noir| Oui|  |
     | CO~2~ petit | [:material-download: CO2_petit.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/CO2/CO2_petit.stl) | 4 ou 5| Noir et rouge | Oui +brim 8% | Pour éviter les changements de couleur, imprimer en blanc et peindre |
-    | **O~2~** gros | [O2_gros.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Photosynth%C3%A8se_petits/O2/O2_gros.obj) | 1| Rouge| Oui|  |
+    | O~2~ gros | [O2_gros.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Photosynth%C3%A8se_petits/O2/O2_gros.obj) | 1| Rouge| Oui|  |
     | O~2~ petit | [:material-download: O2_petit.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/O2/O2_petit.stl) | 3| Rouge| Oui +brim 8% |  |
-    | **Sucre** grand | [sucre_grand.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Photosynth%C3%A8se_petits/sucre/obj/sucre_grand.obj) | 1| Translucide| Non | Pour l'aspect granuleux : *Fuzzy skin* sur *All walls*, *Fuzzy skin point distance* 0,1 |
+    | Sucre grand | [sucre_grand.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Photosynth%C3%A8se_petits/sucre/obj/sucre_grand.obj) | 1| Translucide| Non | Pour l'aspect granuleux : *Fuzzy skin* sur *All walls*, *Fuzzy skin point distance* 0,1 |
     | Plaque des yeux | [plaque yeux.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/Photosynth%C3%A8se_petits/sucre/obj/plaque%20yeux.obj) |1 | Noir et blanc|Non |  |
     | Bouches | [:material-download: Mouth_stls.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/sucre/obj/Mouth_stls.zip) |1 | Blanc | Non |  |
     | Sucre petit | [:material-download: sucre_petit.stl](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/Photosynth%C3%A8se_petits/sucre/sucre_petit.stl) | 1| Translucide| Non | Pour l'aspect granuleux : *Fuzzy skin* sur *All walls*, *Fuzzy skin point distance* 0,1 |
@@ -199,20 +199,20 @@ Un clic sur :material-download: télécharge directement le fichier.
 
     | Pièce | Fichier | Nb | Couleur | Supports | Remarques |
     |---|---|:-:|---|:-:|---|
-    | **Socle** 1 – PSII | [:material-download: bloc1_PSII.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc1_PSII.zip) | 1 | Blanc et beige rosé | Oui |  |
+    | Socle 1 – PSII | [:material-download: bloc1_PSII.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc1_PSII.zip) | 1 | Blanc et beige rosé | Oui |  |
     | Socle 2 – cytochrome *b~6~f* | [:material-download: bloc2_cytb6f.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc2_cytb6f.zip) | 1 | Blanc et beige rosé | Oui |  |
     | Socle 3 – PSI | [:material-download: bloc3_PSI.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc3_PSI.zip) | 1 | Blanc et beige rosé | Oui |  |
     | Socle 4 – ATP synthase | [:material-download: bloc4_ATPsynthase.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc4_ATPsynthase.zip) | 1 | Blanc et beige rosé | Oui |  |
-    | **Photosystème II** | [:material-download: PSII.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSII.zip) | 1 | Vert foncé | Oui |  |
+    | Photosystème II | [:material-download: PSII.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSII.zip) | 1 | Vert foncé | Oui |  |
     | Antennes du PSII – gauche | [:material-download: PSII_antennas_left.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSII_antennas_left.zip) | 4 | Vert | Non |  |
     | Antennes du PSII – droite | [:material-download: PSII_antennas_right.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSII_antennas_right.zip) | 2 | Vert | Non |  |
     | Cytochrome *b~6~f* | [:material-download: cytb6f.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/cytb6f.zip) | 1 | Rouge | Oui |  |
     | Photosystème I | [:material-download: PSI.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSI.zip) | 1 | Vert foncé | Oui |  |
     | Antennes du PSI | [:material-download: PSI_antennas.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSI_antennas.zip) | 2 | Vert | Non |  |
-    | **ATP synthase** – protéine 1 (partie membranaire) | [:material-download: protein_1.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/protein_1.zip) | 1 | Rouge | Oui + brim 8 mm |  |
+    | ATP synthase – protéine 1 (partie membranaire) | [:material-download: protein_1.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/protein_1.zip) | 1 | Rouge | Oui + brim 8 mm |  |
     | ATP synthase – protéine 2 | [:material-download: protein_2.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/protein_2.zip) | 1 | Rouge | Oui + brim 8 mm |  |
     | ATP synthase – protéine 3 (tête) | [:material-download: protein_3.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/protein_3.zip) | 1 | Rouge | Oui |  |
-    | ATP synthase – axe | [:material-download: axis.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/axis.zip) | 1 | Au choix (pièce non visible) | Oui |  |
+    | ATP synthase – axe | [:material-download: axis.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/axis.zip) | 1 | Au choix (pièce non visible) | Oui | 2 roulements à billes 686-ZZ sont nécessaires, par exemple :<br>diamètre intérieur 6 mm, diamètre extérieur 13 mm, épaisseur 5 mm<br>Référence amazon.fr : 686-ZZ roulements à billes miniatures, lot de 10, 6x13x5 mm |
     | ATP synthase – engrenage | [:material-download: gear.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/gear.zip) | 1 | Au choix (pièce non visible) | Oui |  |
     | ATP synthase – crémaillères | [:material-download: racks.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/racks.zip) | 1 | Au choix (pièce non visible) | Oui |  |
     | ATP synthase – guide | [:material-download: guide.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/guide.zip) | 1 | Au choix (pièce non visible) | Oui |  |
@@ -222,9 +222,9 @@ Un clic sur :material-download: télécharge directement le fichier.
     | ATP synthase – supports | [:material-download: supports.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/supports.zip) | 1 | Au choix (pièce non visible) | Oui |  |
     | ATP synthase – outil d'alignement de l'axe | [:material-download: axis_alignment_tool.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/axis_alignment_tool.zip) | 1 | Au choix (pièce non visible) | Oui | Outil de montage, ne fait pas partie du modèle |
     | Cube ATP | [:material-download: ATP_cube.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/ATP_cube.zip) | 1 | Jaune | Non |  |
-    | **Goutte de départ** – haut | [:material-download: start_waterdrop_up.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/start_waterdrop/obj/start_waterdrop_up.zip) | 1 | Bleu | Oui + brim 10% |  |
+    | Goutte de départ – haut | [:material-download: start_waterdrop_up.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/start_waterdrop/obj/start_waterdrop_up.zip) | 1 | Bleu | Oui + brim 10% |  |
     | Goutte de départ – fond | [:material-download: start_waterdrop_down.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/start_waterdrop/obj/start_waterdrop_down.zip) | 1 | Bleu | Oui + brim 10% |  |
-    | **Chemin des protons** | [:material-download: proton_path.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/proton_path/obj/proton_path.zip) | 1 | Blanc | Oui |  |
+    | Chemin des protons | [:material-download: proton_path.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/proton_path/obj/proton_path.zip) | 1 | Blanc | Oui |  |
     | Supports du chemin des protons | [:material-download: proton_path_supports.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/proton_path/obj/proton_path_supports.zip) | 1 | Bleu | Non | 3 pièces (A, B, C) dans le fichier |
 
 === "Cycle de Calvin"
