@@ -67,7 +67,7 @@ whole plant down to the photosynthetic chain.
     The complexes lined up on their membrane, and a chute along which the
     electrons travel.
 
-    [:octicons-file-directory-24: 3D files](https://github.com/cecile-lecampion/VCCV/tree/main/Modele_3D/photosynthesis_chain)
+    [:octicons-file-directory-24: 3D files](https://github.com/cecile-lecampion/VCCV/tree/main/Modele_3D/photosynthesis_chain/full_chain)
 
 -   :material-sync:{ .lg .middle } **The Calvin-Benson-Bassham cycle**
 
@@ -78,7 +78,7 @@ whole plant down to the photosynthetic chain.
     A box with two drawers: one receives the marbles (the electrons) coming
     from the chain, the other holds the sweets (the sugar) that come out!
 
-    [:octicons-file-directory-24: 3D files](https://github.com/cecile-lecampion/VCCV/tree/main/Modele_3D/cycle%20Calvin)
+    [:octicons-file-directory-24: 3D files](https://github.com/cecile-lecampion/VCCV/tree/main/Modele_3D/photosynthesis_chain/full_chain/parts/Calvin_cycle)
 
 </div>
 
@@ -193,27 +193,40 @@ Clicking :material-download: downloads the file directly.
 
     | Piece | File | Qty | Colour | Supports | Notes |
     |---|---|:-:|---|:-:|---|
-    | **Base** 1 – PSII | [:material-download: bloc1_PSII.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/base/obj/bloc1_PSII.zip) | 1 | White and pinkish beige | Yes |  |
-    | Base 2 – cytochrome *b~6~f* | [:material-download: bloc2_cytb6f.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/base/obj/bloc2_cytb6f.zip) | 1 | White and pinkish beige | Yes |  |
-    | Base 3 – PSI | [:material-download: bloc3_PSI.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/base/obj/bloc3_PSI.zip) | 1 | White and pinkish beige | Yes |  |
-    | Base 4 – ATP synthase | [:material-download: bloc4_ATPsynthase.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/base/obj/bloc4_ATPsynthase.zip) | 1 | White and pinkish beige | Yes |  |
-    | **Photosystem II** | [:material-download: PS2.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/elements/obj/PS2.zip) | 1 | Dark green | Yes |  |
-    | Cytochrome *b~6~f* | [:material-download: cytb6f.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/elements/obj/cytb6f.zip) | 1 | Red | Yes |  |
-    | Photosystem I | [:material-download: PS1.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/elements/obj/PS1.zip) | 1 | Dark green | Yes |  |
-    | Antenna | [:material-download: antenna.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/elements/obj/antenna.zip) | 6 | Light green | No |  |
-    | Antenna with hole | [:material-download: antenna_hole.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/elements/obj/antenna_hole.zip) | 2 | Light green | No | Print on its side |
-    | ATP cube | [cube ATP.obj](https://github.com/cecile-lecampion/VCCV/blob/main/Modele_3D/photosynthesis_chain/ATPsynthase/obj/cube%20ATP.obj) | 1 | Yellow | No |  |
+    | **Base** 1 – PSII | [:material-download: bloc1_PSII.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc1_PSII.zip) | 1 | White and pinkish beige | Yes |  |
+    | Base 2 – cytochrome *b~6~f* | [:material-download: bloc2_cytb6f.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc2_cytb6f.zip) | 1 | White and pinkish beige | Yes |  |
+    | Base 3 – PSI | [:material-download: bloc3_PSI.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc3_PSI.zip) | 1 | White and pinkish beige | Yes |  |
+    | Base 4 – ATP synthase | [:material-download: bloc4_ATPsynthase.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/bases/obj/bloc4_ATPsynthase.zip) | 1 | White and pinkish beige | Yes |  |
+    | **Photosystem II** | [:material-download: PSII.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSII.zip) | 1 | Dark green | Yes |  |
+    | PSII antennas – left | [:material-download: PSII_antennas_left.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSII_antennas_left.zip) | 4 | Green | No |  |
+    | PSII antennas – right | [:material-download: PSII_antennas_right.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSII_antennas_right.zip) | 2 | Green | No |  |
+    | Cytochrome *b~6~f* | [:material-download: cytb6f.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/cytb6f.zip) | 1 | Red | Yes |  |
+    | Photosystem I | [:material-download: PSI.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSI.zip) | 1 | Dark green | Yes |  |
+    | PSI antennas | [:material-download: PSI_antennas.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/elements/obj/PSI_antennas.zip) | 2 | Green | No |  |
+    | **ATP synthase** – protein 1 (membrane part) | [:material-download: protein_1.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/protein_1.zip) | 1 | Red | Yes + 8 mm brim |  |
+    | ATP synthase – protein 2 | [:material-download: protein_2.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/protein_2.zip) | 1 | Red | Yes + 8 mm brim |  |
+    | ATP synthase – protein 3 (head) | [:material-download: protein_3.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/protein_3.zip) | 1 | Red | Yes |  |
+    | ATP synthase – axis | [:material-download: axis.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/axis.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – gear | [:material-download: gear.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/gear.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – racks | [:material-download: racks.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/racks.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – guide | [:material-download: guide.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/guide.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – container A | [:material-download: container_A.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/container_A.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – container B | [:material-download: container_B.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/container_B.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – ball lock | [:material-download: ball_bearing_lock.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/ball_bearing_lock.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – supports | [:material-download: supports.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/supports.zip) | 1 | Any (hidden part) | Yes |  |
+    | ATP synthase – axis alignment tool | [:material-download: axis_alignment_tool.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/axis_alignment_tool.zip) | 1 | Any (hidden part) | Yes | Assembly tool, not part of the model |
+    | ATP cube | [:material-download: ATP_cube.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/ATPsynthase/obj/ATP_cube.zip) | 1 | Yellow | No |  |
     | **Starting water drop** – top | [:material-download: start_waterdrop_up.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/start_waterdrop/obj/start_waterdrop_up.zip) | 1 | Blue | Yes + 10% brim |  |
     | Starting water drop – bottom | [:material-download: start_waterdrop_down.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/start_waterdrop/obj/start_waterdrop_down.zip) | 1 | Blue | Yes + 10% brim |  |
-    | **Proton path** | [:material-download: proton_path.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/proton_path/obj/proton_path.zip) | 1 | White | Yes |  |
-    | Proton path support | [:material-download: proton_path_support.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/proton_path/obj/proton_path_support.zip) | 1 | Blue | No |  |
+    | **Proton path** | [:material-download: proton_path.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/proton_path/obj/proton_path.zip) | 1 | White | Yes |  |
+    | Proton path supports | [:material-download: proton_path_supports.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/proton_path/obj/proton_path_supports.zip) | 1 | Blue | No | 3 parts (A, B, C) in the file |
 
 === "Calvin cycle"
 
     | Piece | File | Qty | Colour | Supports | Notes |
     |---|---|:-:|---|:-:|---|
-    | Core (spool) | [:material-download: cycle_noyeau.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/cycle%20Calvin/obj/cycle_noyeau.zip) | 1 | White and black | Yes |  |
-    | Drawers | [:material-download: cycle_tiroirs.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/cycle%20Calvin/obj/cycle_tiroirs.zip) | 1 | White | Yes |  |
+    | Core (spool) | [:material-download: CBB-cycle_main.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/Calvin_cycle/obj/CBB-cycle_main.zip) | 1 | White and black | Yes |  |
+    | Drawers | [:material-download: CBB-cycle_drawers.zip](https://github.com/cecile-lecampion/VCCV/raw/main/Modele_3D/photosynthesis_chain/full_chain/parts/Calvin_cycle/obj/CBB-cycle_drawers.zip) | 1 | White | Yes |  |
 
 === "Accessories"
 
